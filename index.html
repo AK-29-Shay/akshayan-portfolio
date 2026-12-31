@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akshayan Ilankovan — Full-Stack Developer & Software Engineering Undergraduate</title>
+    <meta
+      name="description"
+      content="Personal developer portfolio of Akshayan Ilankovan, a Full-Stack Developer and BSc (Hons) IT undergraduate at SLIIT building scalable web applications, automated testing pipelines, and AI-powered code security tools."
+    />
+    <meta
+      property="og:title"
+      content="Akshayan Ilankovan — Full-Stack Developer"
+    />
+    <meta
+      property="og:description"
+      content="Full-Stack Developer & Software Engineering Undergraduate at SLIIT. Exploring scalable web engineering, Playwright test automation, and hybrid AI code security."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Akshayan Ilankovan — Full-Stack Developer" />
+    <meta
+      name="twitter:description"
+      content="Full-Stack Developer & Software Engineering Undergraduate at SLIIT."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('ak-portfolio-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-[#f8fafc] text-[#0f172a] dark:bg-[#0a0a0f] dark:text-[#f1f5f9] antialiased selection:bg-[#22d3ee]/25 selection:text-[#083344] dark:selection:text-[#ecfeff]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
