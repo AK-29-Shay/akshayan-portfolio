@@ -1,69 +1,47 @@
 # Akshayan Ilankovan — Developer Portfolio
 
-A clean, responsive, static personal developer portfolio built with **React**, **TypeScript**, **Vite**, and **Tailwind CSS**.
+[![CI](https://github.com/AK-29-Shay/akshayan-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/AK-29-Shay/akshayan-portfolio/actions/workflows/ci.yml)
+[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)](https://vite.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+
+**Live Site:** [https://akshayan-portfolio.vercel.app](https://akshayan-portfolio.vercel.app)
+
+A responsive, static personal developer portfolio for **Akshayan Ilankovan** (`AK-29-Shay`) — built with **React 19, TypeScript, Vite 8, and Tailwind CSS v4**, wired to verified repositories and live deployments.
+
+## Featured Projects Wired In
+
+- **L.I.N.U.C.S.** — Hybrid multi-LLM & static analysis code security platform *(SLIIT Group RP-27-IT-103, private research prototype)*
+- **Smart Campus Operations Hub** — Spring Boot 4 + MongoDB + React 19/Vite 8 ([Live](https://smart-campus-ops-hub.vercel.app))
+- **TransitLink** — Expo SDK 51 / React Native / TypeScript transit & QR ticketing app ([Live](https://transit-link-web.vercel.app))
+- **IdeaBridge** — Next.js 16.5 + Supabase student project & mentor platform ([Repo](https://github.com/AK-29-Shay/IdeaBridge))
+- **Smart Campus Hub (Firebase Edition)** — React 19 + Vite 6 + Firebase w/ Demo Mode ([Live](https://smart-campus-hub-app.vercel.app))
+- **Tamil Transliteration Playwright Suite** — 35 automated E2E tests in TypeScript & Playwright ([Repo](https://github.com/AK-29-Shay/tamil-transliteration-playwright-suite))
 
 ## Features
 
-- **Dark & Light Mode** — Defaults to dark mode (`#0a0a0f`) with a crisp cyan accent and a persistent Light / Dark toggle (`localStorage`).
-- **Centralized Content** — All profile copy, skills, projects, experience, and education live in a single typed file: `src/data/portfolioData.ts`.
-- **Featured Research Spotlight** — Highlights **L.I.N.U.C.S.** (*In progress*, SLIIT Group RP-27-IT-103) with a clear separation between individual scope (repository intelligence & context-aware security detection) and the 4-member team platform, plus an interactive architecture modal.
-- **Filterable Skills** — Grouped skills across Languages, Frontend, Backend & Databases, AI & Security, and Testing & DevOps with interactive category filters (no arbitrary percentage bars).
-- **Accessible Contact Workflow** — One-click email copying, direct GitHub link, optional LinkedIn link (hidden until configured), and a validated client-side inquiry form that prepares a pre-filled `mailto:` draft.
-- **Responsive & Accessible** — Mobile-first layout down to `360px`, sticky navigation with mobile drawer, keyboard `ESC` handling, skip-to-content link, and `prefers-reduced-motion` support.
-- **Zero Backend Required** — Purely static site with no database, login, API keys, or server dependencies.
+- **Dark & Light Mode** — Defaults to minimal dark mode (`#0a0a0f`) with cyan accents and persistent theme toggle.
+- **Centralized Typed Content** — All profile copy, skills, projects, experience, and education live in `src/data/portfolioData.ts`.
+- **Optional Resume Flag** — Set `profile.resumeUrl` (e.g. `'/resume.pdf'`) after placing a PDF in `public/` to enable a download link without leaving broken buttons.
+- **Accessible Contact Workflow** — One-click email copy, GitHub (`AK-29-Shay`), LinkedIn, and a validated client-side `mailto:` inquiry form.
+- **CI & SEO** — GitHub Actions CI (`tsc --noEmit` + `vite build`), canonical URL, OpenGraph, and Twitter Card metadata.
 
-## Tech Stack
-
-- React 19
-- TypeScript
-- Vite
-- Tailwind CSS v4
-- Lucide React
-- Fonts: Plus Jakarta Sans & JetBrains Mono
-
-## Getting Started
+## Local Setup
 
 ```bash
-# Install dependencies
 npm install
-
-# Start the local development server
-npm run dev
-
-# Type-check the project
-npm run lint
-
-# Create a production build
-npm run build
-
-# Preview the production build locally
-npm run preview
+npm run dev      # Dev server at http://localhost:3000
+npm run lint     # TypeScript typecheck
+npm run build    # Production build into dist/
+npm run preview  # Preview dist/ locally
 ```
-
-## Customization
-
-Edit **`src/data/portfolioData.ts`** to update your content without touching UI components. Look for the `TODO` comments to plug in:
-
-1. Your **LinkedIn URL** (`profile.linkedinUrl` — automatically appears in the Contact section once added).
-2. Direct repository and live demo URLs for **L.I.N.U.C.S.** and **IdeaBridge** (and richer details for IdeaBridge when ready).
-
-To replace the profile photo, update `public/assets/aistudio/` or point `profile.photoPath` in `src/data/portfolioData.ts` to your new image.
-
-## Deployment
-
-### Vercel (Recommended)
-
-1. Push this repository to GitHub.
-2. Import the repository in [Vercel](https://vercel.com/).
-3. Keep the default Vite settings:
-   - **Build Command:** `npm run build`
-   - **Output Directory:** `dist`
-4. Click **Deploy** (no environment variables needed).
 
 ## Contact
 
 - **GitHub:** [github.com/AK-29-Shay](https://github.com/AK-29-Shay)
 - **Email:** akshayan2906@gmail.com
+- **LinkedIn:** [linkedin.com/in/akshayan-ilankovan-54464431a](https://www.linkedin.com/in/akshayan-ilankovan-54464431a)
 
 ## License
 

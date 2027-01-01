@@ -1,7 +1,7 @@
 /**
  * Centralized portfolio data module.
  * Edit this single file to update your profile, add future GitHub projects,
- * or plug in your LinkedIn URL and live demo links.
+ * or plug in your resume PDF when ready.
  *
  * Privacy note: Phone number, A/L & O/L results, and CGPA are intentionally excluded.
  */
@@ -82,8 +82,8 @@ export const PORTFOLIO_DATA = {
   profile: {
     name: 'Akshayan Ilankovan',
     shortWordmark: 'Akshayan Ilankovan',
-    role: 'Full-Stack Developer & Software Engineering Undergraduate',
-    greeting: 'Open to software engineering, full-stack, and AI intern roles',
+    role: 'Junior Full-Stack Developer | Final-year IT Undergraduate at SLIIT',
+    greeting: 'Open to Remote, Hybrid & On-site software engineering roles',
     location: 'Malabe, Colombo, Sri Lanka',
     pitch:
       'I build scalable full-stack web applications, automated end-to-end testing pipelines, and AI-powered developer tools—turning complex technical workflows into clean, reliable software.',
@@ -92,8 +92,9 @@ export const PORTFOLIO_DATA = {
     email: 'akshayan2906@gmail.com',
     githubUrl: 'https://github.com/AK-29-Shay',
     githubHandle: '@AK-29-Shay',
-    // TODO: Add your real LinkedIn profile URL when ready to display it in the Contact section.
-    linkedinUrl: '',
+    linkedinUrl: 'https://www.linkedin.com/in/akshayan-ilankovan-54464431a',
+    // Optional flag for future CV PDF drop-in (place PDF in public/ and set e.g. '/resume.pdf').
+    resumeUrl: null as string | null,
   },
 
   navLinks: [
@@ -107,7 +108,7 @@ export const PORTFOLIO_DATA = {
   highlights: [
     {
       label: '8 Months Startup Experience',
-      detail: 'Trainee / intern full-stack delivery at Codrizon (Mar–Oct 2024)',
+      detail: 'Trainee full-stack delivery at Codrizon (Mar–Oct 2024)',
     },
     {
       label: 'Full-Stack MERN & Next.js',
@@ -122,13 +123,22 @@ export const PORTFOLIO_DATA = {
   about: {
     heading: 'Engineering reliable software across the stack',
     paragraphs: [
-      'I am an Information Technology undergraduate at the Sri Lanka Institute of Information Technology (SLIIT) based in Malabe, Colombo. During my eight-month internship at Codrizon and remote internship work with Cognifyz Technologies, I gained hands-on experience shipping features across MERN, Next.js, Angular/AngularJS, and Redux—working on REST API integration, UI implementation, backend verification, bug fixing, and code cleanup in fast-moving environments.',
-      'Beyond web application development, I care deeply about software quality and developer tooling, including automated end-to-end testing with Playwright and TypeScript. I currently lead SLIIT final-year research group RP-27-IT-103 (a team of four) building L.I.N.U.C.S., where my individual focus is repository intelligence and context-aware security detection using GitHub webhooks, AST analysis, static analyzer adapters, and CWE mapping.',
+      'I am an Information Technology undergraduate at the Sri Lanka Institute of Information Technology (SLIIT) based in Malabe, Colombo. During my eight-month trainee role at Codrizon and remote internship at Cognifyz Technologies, I gained hands-on experience shipping features across MERN, Next.js, AngularJS, and Redux—developing Express/MongoDB REST APIs with authentication, RBAC, and validation, designing UI screens, fixing bugs, and testing with Postman and Git.',
+      'Beyond web application development, I care deeply about software quality and developer tooling, including automated end-to-end testing with Playwright and TypeScript. I currently lead SLIIT final-year research group RP-27-IT-103 (a team of four) building L.I.N.U.C.S., a hybrid multi-LLM and static analysis code security platform (Topic Assessment Form presented December 2026).',
     ],
     focusAreas: [
-      { title: 'Target Roles', value: 'Software Engineering Intern · Junior Full-Stack Developer · AI Engineer Intern' },
-      { title: 'Location', value: 'Malabe, Colombo, Sri Lanka' },
-      { title: 'Current Focus', value: 'Full-stack TypeScript systems, E2E automation, and static/LLM code security' },
+      {
+        title: 'Target Roles',
+        value: 'Full-Stack Software Engineer · Software Engineer (also open to QA / Automation & AI / LLM Engineer)',
+      },
+      {
+        title: 'Location & Work Mode',
+        value: 'Malabe, Colombo, Sri Lanka · Open to Remote, Hybrid & On-site',
+      },
+      {
+        title: 'Spoken Languages',
+        value: 'English (Advanced) · Tamil (Native) · Sinhala (Basic)',
+      },
     ],
   },
 
@@ -145,29 +155,29 @@ export const PORTFOLIO_DATA = {
     {
       id: 'languages',
       title: 'Languages',
-      description: 'Core programming languages used across web applications, APIs, databases, and tooling.',
-      items: ['JavaScript', 'TypeScript', 'Java', 'SQL', 'Python'],
+      description: 'Core programming languages used across web applications, APIs, mobile apps, and tooling.',
+      items: ['JavaScript', 'TypeScript', 'Java', 'SQL', 'Python', 'Kotlin'],
     },
     {
       id: 'frontend',
-      title: 'Frontend',
-      description: 'Component-driven interfaces, state management, responsive styling, and code-editing UX.',
-      items: ['React', 'Next.js 14', 'Angular', 'AngularJS', 'Redux', 'Tailwind CSS', 'Monaco Editor'],
+      title: 'Frontend & Mobile',
+      description: 'Component-driven interfaces, state management, responsive styling, and cross-platform apps.',
+      items: ['React', 'Next.js', 'AngularJS', 'Redux', 'Tailwind CSS', 'React Native / Expo', 'Vite'],
     },
     {
       id: 'backend',
       title: 'Backend & Databases',
-      description: 'Service APIs, schema validation, relational and document persistence, and vector search.',
+      description: 'Service APIs, schema validation, authentication, and relational/document persistence.',
       items: [
         'Node.js',
         'Express.js',
         'NestJS',
-        'FastAPI',
+        'Spring Boot 4',
         'MongoDB',
         'PostgreSQL',
-        'pgvector',
+        'Supabase',
+        'Firebase',
         'REST APIs',
-        'Zod',
       ],
     },
     {
@@ -175,22 +185,20 @@ export const PORTFOLIO_DATA = {
       title: 'AI, Security & Tooling',
       description: 'Hybrid multi-LLM workflows, deterministic static analyzers, and containerized sandboxes.',
       items: [
-        'Google Gemini API',
         'Multi-LLM Orchestration',
         'Ollama',
-        'Groq',
-        'GitHub Models',
-        'Semgrep',
-        'ESLint',
-        'Ruff',
+        'Gemini',
+        'Python/TS AST Analysis',
+        'OAuth2 / JWT',
+        'RBAC',
         'Docker',
       ],
     },
     {
       id: 'testing-devops',
       title: 'Testing & DevOps',
-      description: 'End-to-end verification, system testing practices, source control workflows, and cloud workspaces.',
-      items: ['Playwright (E2E Automation)', 'Full-System Testing', 'Git & GitHub Workflows', 'Firebase Studio'],
+      description: 'End-to-end verification, unit/integration testing, source control workflows, and CI.',
+      items: ['Playwright (E2E)', 'Jest', 'Vitest', 'JUnit', 'Postman', 'Git & GitHub Actions'],
     },
   ] satisfies SkillGroup[],
 
@@ -200,22 +208,22 @@ export const PORTFOLIO_DATA = {
       title: 'L.I.N.U.C.S.',
       subtitle: 'Logical Integration & Neural Utility for Code Security',
       kicker: 'Featured Research Project · SLIIT Group RP-27-IT-103',
-      status: 'In progress',
+      status: 'In progress · Private Research Prototype',
       featured: true,
       summary:
-        'A privacy-aware, GitHub-integrated hybrid multi-LLM and static analysis platform for automated code smell detection, vulnerability scanning, fix generation, and automated testing inside Docker sandboxes.',
+        'A privacy-aware, hybrid multi-LLM and static analysis platform for automated code security inspection, alternative patch generation, independent verification, and hard-gated review decisions.',
       problem:
-        'Development teams often juggle disconnected static linters and cloud AI tools that lack repository context or expose private code. L.I.N.U.C.S. combines deterministic analyzers with configurable local and cloud LLM orchestration to deliver grounded security findings and testable fixes.',
+        'Development teams often juggle disconnected static linters and cloud AI tools that lack repository context or expose private code. L.I.N.U.C.S. combines deterministic AST analysis with configurable local and cloud LLM workflows to deliver grounded findings and independently verified fixes.',
       roleLabel: 'Team Lead (Team of 4)',
       teamScope: {
         heading: 'Team Platform Scope (4 Members)',
         description:
-          'Collaborative final-year research platform integrating static analysis with hybrid multi-LLM workflows inside isolated runtime environments.',
+          'Collaborative final-year research platform integrating static analysis with hybrid multi-LLM workflows and independent verification (Topic Assessment Form presented December 2026).',
         points: [
-          'GitHub-integrated automated code smell detection and vulnerability scanning workflow',
-          'Privacy-aware multi-LLM orchestration supporting local (Ollama) and hosted models (Gemini, Groq, GitHub Models)',
-          'Patch/fix generation paired with automated verification inside Docker sandboxes',
-          'Developer-facing review experience powered by Next.js 14 and Monaco Editor',
+          'Next.js 16 web UI, NestJS API, SQLite persistence, and durable single-worker job queue',
+          'Deterministic alternative patch generation and independent verification gating',
+          'Privacy-aware local-only abstention without substituting unverified demo output',
+          'Automated Node, Python, offline HTTP smoke, and Playwright E2E CI pipeline',
         ],
       },
       myComponent: {
@@ -223,97 +231,188 @@ export const PORTFOLIO_DATA = {
         description:
           'End-to-end ownership of repository intelligence and context-aware security detection feeding downstream fix generation.',
         points: [
-          'GitHub webhook ingestion and repository context indexing',
-          'AST analysis for structural code understanding prior to detection',
-          'Unified adapters for Semgrep, ESLint, and Ruff static analysis tools',
-          'CWE mapping to normalize detected findings with standardized weakness categories',
+          'GitHub webhook ingestion and immutable commit-scoped repository snapshots',
+          'Python 3.14 and TypeScript AST analysis for structural code understanding',
+          'Unified static analyzer integration and normalized finding pipelines',
+          'Research framing, threat modeling, and CI/dependency security hardening',
         ],
       },
       techStack: [
-        'Next.js 14',
+        'Next.js 16',
         'NestJS',
-        'FastAPI',
-        'Semgrep',
-        'ESLint',
-        'Ruff',
+        'Python 3.14 AST',
+        'SQLite',
+        'Docker',
+        'Playwright',
         'Ollama',
         'Gemini',
-        'PostgreSQL',
-        'pgvector',
-        'Docker',
-        'Monaco Editor',
       ],
-      // TODO: Replace with the direct L.I.N.U.C.S. repository URL and live demo URL once made public.
       githubUrl: 'https://github.com/AK-29-Shay',
-      githubLabel: 'View on GitHub',
+      githubLabel: 'Private Repo · View Profile',
       architectureLayers: [
         {
           stage: '01',
           title: 'GitHub Webhooks & Repo Intelligence',
           owner: 'my-component',
-          summary: 'Listens for repository events and extracts structural context with AST analysis.',
+          summary: 'Listens for repository events and extracts commit-scoped context with AST analysis.',
         },
         {
           stage: '02',
-          title: 'Static Analyzer Adapters & CWE Mapping',
+          title: 'Static Analysis & Finding Normalization',
           owner: 'my-component',
-          summary: 'Runs Semgrep, ESLint, and Ruff through unified adapters and maps outputs to CWE IDs.',
+          summary: 'Runs deterministic Python/TypeScript analyzers and produces structured findings.',
         },
         {
           stage: '03',
-          title: 'Vector Context & Multi-LLM Orchestration',
+          title: 'Hybrid Multi-LLM Orchestration',
           owner: 'team-platform',
-          summary: 'Indexes context in PostgreSQL/pgvector and routes prompts across Ollama and Gemini.',
+          summary: 'Routes context across configurable local (Ollama) and hosted LLM providers.',
         },
         {
           stage: '04',
-          title: 'Fix Generation & Docker Sandbox Checks',
+          title: 'Verification & Review Gating',
           owner: 'team-platform',
-          summary: 'Proposes code fixes inside Monaco Editor and validates changes in isolated containers.',
+          summary: 'Checks candidate patches against automated tests and blocks unverified approvals.',
         },
       ],
     },
     {
-      id: 'ideabridge',
-      title: 'IdeaBridge',
-      subtitle: 'Full-Stack Web Application',
-      kicker: 'Web Application · AK-29-Shay',
-      status: 'GitHub Repository',
+      id: 'smart-campus-ops-hub',
+      title: 'Smart Campus Operations Hub',
+      subtitle: 'Spring Boot 4 + React University Operations Platform',
+      kicker: 'Full-Stack Group Project · IT3030 PAF',
+      status: 'Live Frontend',
       featured: false,
       summary:
-        'A full-stack web application published under my GitHub profile, built to demonstrate end-to-end application structure, frontend interactivity, and backend API design.',
+        'University operations platform with facility & equipment cataloging, conflict-safe QR booking check-ins, incident ticketing with image attachments, OAuth2/JWT authentication, RBAC, and in-app notifications.',
       problem:
-        'Built as part of my hands-on full-stack software engineering work on GitHub, bringing together structured client views and server-side integration in one maintainable codebase.',
+        'Campus facilities, room bookings, maintenance tickets, and notifications are often managed in disconnected spreadsheets. Smart Campus Operations Hub unifies all three workflows behind role-based security.',
+      roleLabel: 'Auth, User Mgmt, OAuth2 & Notifications',
+      techStack: [
+        'Java 17',
+        'Spring Boot 4.0.5',
+        'MongoDB',
+        'React 19',
+        'Vite 8',
+        'OAuth2 / JWT',
+        'QR Check-In',
+      ],
+      githubUrl: 'https://github.com/AK-29-Shay/it3030-paf-2026-smart-campus-group58',
+      githubLabel: 'View Repo',
+      liveUrl: 'https://smart-campus-ops-hub.vercel.app',
+    },
+    {
+      id: 'transit-link',
+      title: 'TransitLink',
+      subtitle: 'Cross-Platform University Transit & QR Ticketing App',
+      kicker: 'Mobile & Web · Expo SDK 51',
+      status: 'Live Web Demo',
+      featured: false,
+      summary:
+        'Offline-first cross-platform transit app with Passenger journey search & QR digital ticketing, an Admin operations workspace, and Transport Officer incident management & verification. Backed by 255/255 passing Jest tests.',
+      problem:
+        'Commuters, officers, and administrators need one mobile-first interface for route search, seat reservations, QR ticket verification, and disruption tracking without heavy infrastructure.',
+      roleLabel: 'Full-Stack & Mobile Developer',
+      techStack: [
+        'Expo SDK 51',
+        'React Native',
+        'TypeScript',
+        'Expo Router',
+        'AsyncStorage',
+        'Jest (255 tests)',
+        'Express / MongoDB',
+      ],
+      githubUrl: 'https://github.com/AK-29-Shay/transit-link',
+      githubLabel: 'View Repo',
+      liveUrl: 'https://transit-link-web.vercel.app',
+    },
+    {
+      id: 'ideabridge',
+      title: 'IdeaBridge',
+      subtitle: 'Student Project Sharing & Mentor Discovery Platform',
+      kicker: 'Full-Stack Web App · Next.js 16',
+      status: 'CI Green · Live pending Supabase restore',
+      featured: false,
+      summary:
+        'Consolidated Next.js 16 App Router platform for student project sharing, mentor discovery, structured idea discussions, mentorship requests/bookings, analytics, and role-based dashboards with 16 Playwright E2E tests.',
+      problem:
+        'Students need a structured space to validate early project ideas, gather feedback, and connect with mentors across dedicated Student, Mentor, and Admin workspaces.',
       roleLabel: 'Full-Stack Developer',
-      techStack: ['Full-Stack Web', 'Frontend & REST APIs', 'GitHub'],
-      // TODO: Replace githubUrl with the exact IdeaBridge repository URL (e.g. https://github.com/AK-29-Shay/<repo-name>),
-      // add liveUrl if deployed, and expand summary/problem/techStack with the exact repo details.
-      githubUrl: 'https://github.com/AK-29-Shay',
-      githubLabel: 'Browse on GitHub',
+      techStack: [
+        'Next.js 16.5',
+        'React 19',
+        'TypeScript',
+        'Supabase',
+        'Tailwind CSS v4',
+        'Playwright (16 E2E)',
+      ],
+      githubUrl: 'https://github.com/AK-29-Shay/IdeaBridge',
+      githubLabel: 'View Repo',
+    },
+    {
+      id: 'smart-campus-hub-firebase',
+      title: 'Smart Campus Hub (Firebase Edition)',
+      subtitle: 'Role-Gated Campus Dashboard with Automatic Demo Mode',
+      kicker: 'Web App · React 19 + Firebase',
+      status: 'Live Demo',
+      featured: false,
+      summary:
+        'Lightweight role-gated campus operations dashboard featuring QR resource codes, hardened RBAC Firestore rules, automatic zero-key Demo Mode fallback, Vitest unit tests, and green GitHub Actions CI.',
+      problem:
+        'Demonstrates a fast, deployable React/Vite SPA for campus facilities, bookings, and maintenance tickets that works out of the box locally or with Firebase Auth & Cloud Firestore.',
+      roleLabel: 'Full-Stack Developer',
+      techStack: [
+        'React 19',
+        'Vite 6',
+        'TypeScript',
+        'Firebase Auth / Firestore',
+        'Demo Mode',
+        'Vitest',
+      ],
+      githubUrl: 'https://github.com/AK-29-Shay/Smart-Campus-Hub-App',
+      githubLabel: 'View Repo',
+      liveUrl: 'https://smart-campus-hub-app.vercel.app',
+    },
+    {
+      id: 'tamil-transliteration-suite',
+      title: 'Tamil Transliteration Playwright Suite',
+      subtitle: 'Automated E2E QA Suite (35 Scenarios)',
+      kicker: 'QA & Test Automation · Playwright',
+      status: 'CI Green',
+      featured: false,
+      summary:
+        'Automated end-to-end Playwright + TypeScript suite verifying Romanized Tamil (Tanglish) to Tamil Unicode conversion across 24 positive functional, 10 negative/robustness, and 1 real-time UI scenario.',
+      problem:
+        'Manual regression testing across Tamil grammar inflections, mixed English-Tamil clauses, slang, and punctuation is slow and error-prone. This suite automates validation with strict TypeScript and CI.',
+      roleLabel: 'QA / Test Automation Engineer',
+      techStack: ['TypeScript', 'Playwright', 'GitHub Actions', 'E2E Testing'],
+      githubUrl: 'https://github.com/AK-29-Shay/tamil-transliteration-playwright-suite',
+      githubLabel: 'View Repo',
     },
   ] satisfies ProjectItem[],
 
   experience: [
     {
       id: 'codrizon',
-      role: 'Trainee / Intern Full-Stack Developer',
+      role: 'Trainee Full-Stack Developer',
       company: 'Codrizon',
       modeOrLocation: 'Sri Lanka',
       period: 'March 2024 – October 2024',
       highlights: [
-        'Contributed to MERN, Next.js, Angular / AngularJS, and Redux frontend development alongside UI design improvements.',
-        'Integrated REST APIs across client and server workflows in a fast-paced startup environment.',
-        'Executed backend and full-system testing, resolved production bugs, cleaned up legacy code, and delivered assigned features.',
+        'Built features across MERN, Next.js, AngularJS, and Redux in a fast-paced startup environment.',
+        'Developed and integrated Node.js/Express REST APIs backed by MongoDB (CRUD workflows, authentication, role-based access, and input validation).',
+        'Fixed bugs, cleaned up code, designed UI screens, and tested/debugged workflows with Postman and Git.',
       ],
-      stack: ['React', 'Next.js', 'Angular / AngularJS', 'Redux', 'Node.js', 'MongoDB', 'REST APIs'],
+      stack: ['MERN', 'Next.js', 'AngularJS', 'Redux', 'Node.js', 'Express', 'MongoDB', 'Postman', 'Git'],
     },
     {
       id: 'cognifyz',
       role: 'Full-Stack Development Intern',
       company: 'Cognifyz Technologies',
       modeOrLocation: 'Remote',
+      period: 'February 16, 2025 – March 16, 2025',
       highlights: [
-        'Completed end-to-end full-stack web development tasks and assigned deliverables remotely.',
+        'Completed assigned remote full-stack web development tasks and deliverables.',
       ],
       stack: ['Full-Stack Web Development', 'Frontend UI', 'Backend Integration'],
     },
@@ -323,10 +422,11 @@ export const PORTFOLIO_DATA = {
     {
       degree: 'BSc (Hons) in Information Technology',
       institution: 'Sri Lanka Institute of Information Technology (SLIIT)',
-      shortName: 'SLIIT · Weekend Batch',
-      schedule: 'Final Year starting January 2027 · Expected graduation around March 2028',
+      shortName: 'SLIIT · Weekend Program',
+      schedule: '4th Year starting January 2027 · Expected graduation March 2028',
       notes: [
-        'Leading final-year research group RP-27-IT-103 (team of four) on L.I.N.U.C.S., a hybrid multi-LLM and static analysis code security platform.',
+        'Team Lead of a 4-member SLIIT final-year research team (Group RP-27-IT-103) building L.I.N.U.C.S., a hybrid multi-LLM & static analysis code security platform (Topic Assessment Form presented December 2026).',
+        'Completed MongoDB Atlas Administrator Learning Path (2026 — learning path, not the official certification exam).',
       ],
     },
   ] satisfies EducationItem[],

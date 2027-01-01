@@ -216,77 +216,78 @@ export function ProjectsSection({ onOpenProject }: ProjectsSectionProps) {
           </article>
         )}
 
-        {/* Secondary project card(s): IdeaBridge */}
+        {/* Secondary project cards: clean 2-column grid */}
         {secondaryProjects.length > 0 && (
           <div className="mt-6 grid gap-6 md:grid-cols-2">
             {secondaryProjects.map((project) => (
               <article
                 key={project.id}
-                className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 transition-colors duration-150 hover:border-slate-300 sm:p-7 md:col-span-2 lg:col-span-2 dark:border-[#222534] dark:bg-[#11121a] dark:hover:border-[#32374f]"
+                className="flex flex-col justify-between gap-6 rounded-2xl border border-slate-200 bg-white p-6 transition-colors duration-150 hover:border-slate-300 sm:p-7 dark:border-[#222534] dark:bg-[#11121a] dark:hover:border-[#32374f]"
               >
-                <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
-                  <div className="max-w-3xl">
-                    <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs">
-                      <span className="font-mono font-medium text-cyan-800 dark:text-cyan-400">
-                        {project.kicker}
-                      </span>
-                      <span aria-hidden="true" className="text-slate-300 dark:text-slate-600">
-                        ·
-                      </span>
-                      <span className="font-mono text-slate-600 dark:text-slate-400">
-                        {project.roleLabel}
-                      </span>
-                    </div>
-
-                    <h3 className="mt-3 text-xl font-bold tracking-tight text-slate-950 sm:text-2xl dark:text-slate-50">
-                      {project.title}
-                    </h3>
-                    <p className="mt-1 text-sm font-medium text-slate-600 dark:text-slate-400">
-                      {project.subtitle}
-                    </p>
-                    <p className="mt-3 text-sm leading-relaxed text-slate-700 sm:text-[15px] dark:text-slate-300">
-                      {project.summary}
-                    </p>
-
-                    <ul
-                      aria-label={`${project.title} focus areas`}
-                      className="mt-5 flex flex-wrap gap-x-2.5 gap-y-1.5 font-mono text-xs text-slate-600 dark:text-slate-400"
-                    >
-                      {project.techStack.map((item, idx) => (
-                        <li key={item} className="inline-flex items-center gap-2.5">
-                          <span>{item}</span>
-                          {idx < project.techStack.length - 1 && (
-                            <span aria-hidden="true" className="text-slate-300 dark:text-slate-600">
-                              ·
-                            </span>
-                          )}
-                        </li>
-                      ))}
-                    </ul>
+                <div>
+                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs">
+                    <span className="font-mono font-medium text-cyan-800 dark:text-cyan-400">
+                      {project.kicker}
+                    </span>
+                    <span aria-hidden="true" className="text-slate-300 dark:text-slate-600">
+                      ·
+                    </span>
+                    <span className="font-mono text-slate-600 dark:text-slate-400">
+                      {project.status}
+                    </span>
                   </div>
 
-                  <div className="flex flex-wrap items-center gap-3 shrink-0">
-                    {project.liveUrl && (
-                      <a
-                        href={project.liveUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex min-h-10 items-center gap-2 rounded-lg bg-cyan-800 px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-cyan-700 whitespace-nowrap shrink-0 dark:bg-cyan-400 dark:text-[#081217] dark:hover:bg-cyan-300"
-                      >
-                        <span>Live Demo</span>
-                        <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                      </a>
-                    )}
+                  <h3 className="mt-3 text-xl font-bold tracking-tight text-slate-950 sm:text-2xl dark:text-slate-50">
+                    {project.title}
+                  </h3>
+                  <p className="mt-1 text-sm font-medium text-slate-600 dark:text-slate-400">
+                    {project.subtitle}
+                  </p>
+                  <p className="mt-2 font-mono text-xs text-slate-500 dark:text-slate-400">
+                    Role: {project.roleLabel}
+                  </p>
+                  <p className="mt-3 text-sm leading-relaxed text-slate-700 sm:text-[15px] dark:text-slate-300">
+                    {project.summary}
+                  </p>
+
+                  <ul
+                    aria-label={`${project.title} focus areas`}
+                    className="mt-5 flex flex-wrap gap-x-2.5 gap-y-1.5 font-mono text-xs text-slate-600 dark:text-slate-400"
+                  >
+                    {project.techStack.map((item, idx) => (
+                      <li key={item} className="inline-flex items-center gap-2.5">
+                        <span>{item}</span>
+                        {idx < project.techStack.length - 1 && (
+                          <span aria-hidden="true" className="text-slate-300 dark:text-slate-600">
+                            ·
+                          </span>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div className="flex flex-wrap items-center gap-3 border-t border-slate-100 pt-5 dark:border-[#1e2130]">
+                  {project.liveUrl && (
                     <a
-                      href={project.githubUrl}
+                      href={project.liveUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex min-h-10 items-center gap-2 rounded-lg border border-slate-300 px-4 py-2 text-xs font-semibold text-slate-900 transition-colors hover:border-cyan-700 hover:text-cyan-800 whitespace-nowrap shrink-0 dark:border-[#2a2e42] dark:text-slate-200 dark:hover:border-cyan-400/70 dark:hover:text-cyan-300"
+                      className="inline-flex min-h-10 items-center gap-2 rounded-lg bg-cyan-800 px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-cyan-700 whitespace-nowrap shrink-0 dark:bg-cyan-400 dark:text-[#081217] dark:hover:bg-cyan-300"
                     >
-                      <Github className="h-3.5 w-3.5" aria-hidden="true" />
-                      <span>{project.githubLabel}</span>
+                      <span>Live Demo</span>
+                      <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
                     </a>
-                  </div>
+                  )}
+                  <a
+                    href={project.githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-10 items-center gap-2 rounded-lg border border-slate-300 px-4 py-2 text-xs font-semibold text-slate-900 transition-colors hover:border-cyan-700 hover:text-cyan-800 whitespace-nowrap shrink-0 dark:border-[#2a2e42] dark:text-slate-200 dark:hover:border-cyan-400/70 dark:hover:text-cyan-300"
+                  >
+                    <Github className="h-3.5 w-3.5" aria-hidden="true" />
+                    <span>{project.githubLabel}</span>
+                  </a>
                 </div>
               </article>
             ))}
