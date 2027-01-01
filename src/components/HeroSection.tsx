@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowDownRight, Github } from 'lucide-react';
+import { ArrowDownRight, Download, Github } from 'lucide-react';
 import { PORTFOLIO_DATA } from '../data/portfolioData';
 import { ThemeToggle } from './ThemeToggle';
 
@@ -73,6 +73,18 @@ export function HeroSection({ theme, onToggleTheme }: HeroSectionProps) {
                 <Github className="h-4 w-4" aria-hidden="true" />
                 <span>GitHub Profile</span>
               </a>
+
+              {PORTFOLIO_DATA.profile.resumeUrl && (
+                <a
+                  href={PORTFOLIO_DATA.profile.resumeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-900 transition-colors duration-150 hover:border-cyan-700 hover:text-cyan-800 whitespace-nowrap shrink-0 dark:border-[#2a2e42] dark:bg-[#11121a] dark:text-slate-100 dark:hover:border-cyan-400/70 dark:hover:text-cyan-300"
+                >
+                  <Download className="h-4 w-4" aria-hidden="true" />
+                  <span>Download CV</span>
+                </a>
+              )}
 
               <a
                 href="#contact"

@@ -93,8 +93,7 @@ export const PORTFOLIO_DATA = {
     githubUrl: 'https://github.com/AK-29-Shay',
     githubHandle: '@AK-29-Shay',
     linkedinUrl: 'https://www.linkedin.com/in/akshayan-ilankovan-54464431a',
-    // Optional flag for future CV PDF drop-in (place PDF in public/ and set e.g. '/resume.pdf').
-    resumeUrl: null as string | null,
+    resumeUrl: '/Akshayan_Ilankovan_CV.pdf' as string | null,
   },
 
   navLinks: [
@@ -137,7 +136,7 @@ export const PORTFOLIO_DATA = {
       },
       {
         title: 'Spoken Languages',
-        value: 'English (Advanced) · Tamil (Native) · Sinhala (Basic)',
+        value: 'English (Advanced) · Tamil (Native) · Sinhala (Basic) · German (Beginner, learning)',
       },
     ],
   },
@@ -211,10 +210,10 @@ export const PORTFOLIO_DATA = {
       status: 'In progress · Private Research Prototype',
       featured: true,
       summary:
-        'A privacy-aware, hybrid multi-LLM and static analysis platform for automated code security inspection, alternative patch generation, independent verification, and hard-gated review decisions.',
+        'A privacy-aware, hybrid multi-LLM and static analysis platform (“Inspect deeply. Reason together. Refactor safely.”) for automated code security inspection, alternative patch generation, independent verification, and hard-gated review decisions.',
       problem:
         'Development teams often juggle disconnected static linters and cloud AI tools that lack repository context or expose private code. L.I.N.U.C.S. combines deterministic AST analysis with configurable local and cloud LLM workflows to deliver grounded findings and independently verified fixes.',
-      roleLabel: 'Team Lead (Team of 4)',
+      roleLabel: 'Team Lead & R1 Component Lead (Team of 4)',
       teamScope: {
         heading: 'Team Platform Scope (4 Members)',
         description:
@@ -331,7 +330,7 @@ export const PORTFOLIO_DATA = {
       title: 'IdeaBridge',
       subtitle: 'Student Project Sharing & Mentor Discovery Platform',
       kicker: 'Full-Stack Web App · Next.js 16',
-      status: 'CI Green · Live pending Supabase restore',
+      status: 'Live Web App',
       featured: false,
       summary:
         'Consolidated Next.js 16 App Router platform for student project sharing, mentor discovery, structured idea discussions, mentorship requests/bookings, analytics, and role-based dashboards with 16 Playwright E2E tests.',
@@ -348,6 +347,7 @@ export const PORTFOLIO_DATA = {
       ],
       githubUrl: 'https://github.com/AK-29-Shay/IdeaBridge',
       githubLabel: 'View Repo',
+      liveUrl: 'https://ideabridge-iota.vercel.app',
     },
     {
       id: 'smart-campus-hub-firebase',
