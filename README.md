@@ -6,7 +6,7 @@
 [![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)](https://vite.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 
-**Live Site:** [https://akshayan-portfolio.vercel.app](https://akshayan-portfolio.vercel.app)
+**Live Site:** [https://akshayan-portfolio-two.vercel.app](https://akshayan-portfolio-two.vercel.app)
 
 A responsive, static personal developer portfolio for **Akshayan Ilankovan** (`AK-29-Shay`) — built with **React 19, TypeScript, Vite 8, and Tailwind CSS v4**, wired to verified repositories and live deployments.
 
